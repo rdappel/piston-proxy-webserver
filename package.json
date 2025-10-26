@@ -1,0 +1,16 @@
+{
+  "name": "piston-webserver",
+  "version": "1.0.0",
+  "description": "Piston Webserver",
+  "license": "ISC",
+  "author": "Ryan Appel",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
